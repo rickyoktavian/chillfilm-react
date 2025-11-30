@@ -1,0 +1,115 @@
+/* src/components/series/Series.css */
+
+/* * 1. Impor semua styling dari Home.css agar desainnya identik. 
+ * Ini adalah cara cepat untuk menduplikasi style.
+ */
+@import '../Home/Home.css';
+
+/* * 2. Tambahkan atau ganti styling yang spesifik untuk Series.jsx.
+ * Kita hanya perlu mengubah gambar Hero Section dan Continue Section.
+ */
+
+.series-page {
+    /* Hanya untuk memastikan class root-nya ada */
+    background-color: #2f3334;
+}
+
+/* Mengubah background image untuk Hero Section Series */
+.herosect-series {
+    position: relative;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/thelasofus.jpg"); 
+    height: 587px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+/* Mengubah background image untuk item Melanjutkan Tonton Series */
+.series-continue-first {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/hotd.jpg"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+.series-continue-second {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/aliceinborder.png"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+.series-continue-third {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/onepice.png"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+.series-continue-fourth {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/wednes.png"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+/* --- Media Query untuk Mobile (jika perlu) --- */
+
+@media (max-width: 600px) {
+    .herosect-series {
+        height: 225px;
+    }
+    
+    .series-continue-first, 
+    .series-continue-second, 
+    .series-continue-third, 
+    .series-continue-fourth {
+        height: 141px;
+    }
+}
+
+/* * CATATAN: Karena Anda mengimpor Home.css, pastikan di Home.css:
+ * - .header, .navbar, .footer, dll. adalah kelas umum (tidak diawali .home)
+ * - Atau, Series.jsx harus menggunakan semua nama kelas yang sama dengan Home.jsx 
+ * (kecuali class root-nya dan yang spesifik seperti herosect).
+ * * Di Series.jsx, saya telah memastikan menggunakan kelas umum seperti `.header`, 
+ * `.navbar`, `.site-footer`, dan `.top-rating` agar styling-nya terwarisi. 
+ */

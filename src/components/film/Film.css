@@ -1,0 +1,105 @@
+/* src/components/film/Film.css */
+
+/* * 1. Impor semua styling dari Home.css agar desainnya identik. */
+@import '../Home/Home.css';
+
+/* * 2. Tambahkan atau ganti styling yang spesifik untuk Film.jsx.
+ * Kita hanya perlu mengubah gambar Hero Section dan Continue Section.
+ */
+
+.film-page {
+    /* Hanya untuk memastikan class root-nya ada */
+    background-color: #2f3334;
+}
+
+/* Mengubah background image untuk Hero Section Film */
+.herosect-film {
+    position: relative;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/avatarzs.jpeg"); 
+    height: 587px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+/* Mengubah background image untuk item Melanjutkan Tonton Film */
+.film-continue-first {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/dontlookup.png"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+.film-continue-second {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/bluelock.png"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+.film-continue-third {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/batman.png"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+.film-continue-fourth {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    /* Ganti gambar di sini! Sesuaikan path-nya */
+    background-image: url("../images/otto.png"); 
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    padding: 10px;
+}
+
+/* --- Media Query untuk Mobile (jika perlu) --- */
+
+@media (max-width: 600px) {
+    .herosect-film {
+        height: 225px;
+    }
+    
+    .film-continue-first, 
+    .film-continue-second, 
+    .film-continue-third, 
+    .film-continue-fourth {
+        height: 141px;
+    }
+}

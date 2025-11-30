@@ -1,0 +1,167 @@
+/* src/components/Auth/Auth.css */
+
+/* Menyesuaikan selector .body menjadi .auth-page dan path gambar */
+.auth-page {
+  background-image: url("/images/bg-masuk.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background-color: rgba(30, 30, 30, 0.9); 
+  padding: 40px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  color: #eaeaea;
+  text-align: center;
+}
+
+.login-form .logo img {
+  width: 100px;
+  margin-bottom: 10px;
+}
+/* ... (lanjutkan semua styling dari login-css.css/register-css.css) ... */
+/* ... (Semua gaya sisanya dari file login-css.css dan register-css.css yang diunggah) ... */
+.login-form h1 {
+  margin: 0 0 10px 0;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.login-form .subtitle {
+  margin-bottom: 30px;
+  color: #a0a0a0;
+}
+
+/* --- Grup Input & Label --- */
+.input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: #333;
+  border: 1px solid #555;
+  border-radius: 24px;
+  color: #ffffff;
+  font-size: 16px;
+  box-sizing: border-box; 
+}
+
+/* --- Link Bantuan (Daftar & Lupa Sandi) --- */
+.form-helpers {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.form-helpers a {
+  color: #a0a0a0;
+  text-decoration: none;
+}
+
+.form-helpers a:hover {
+  text-decoration: underline;
+}
+
+.form-helpers .signup-link strong {
+  color: #ffffff;
+}
+
+/* --- Tombol --- */
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 24px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #444;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.btn-primary:hover {
+  background-color: #555;
+}
+
+.btn-google {
+  background-color: #2a2d30;
+  color: #eaeaea;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-google:hover {
+  background-color: #3c4043;
+}
+
+.btn-google img {
+  width: 20px;
+  height: 20px;
+}
+
+/* --- Pemisah "Atau" --- */
+.separator {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.separator::before,
+.separator::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #444;
+}
+
+.separator span {
+  padding: 0 15px;
+}
+
+/* --- Media Query --- */
+@media (max-width: 600px) {
+  .login-container {
+    padding: 30px 20px;
+    width: 80%;
+    height: auto;
+  }
+  
+  .btn {
+    font-size: 12px;
+  }
+
+  .btn-google img {
+    width: 10px;
+    height: 10px;
+  }
+
+  .separator {
+    margin-bottom: 0px;
+  }
+}

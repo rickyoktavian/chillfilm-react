@@ -1,0 +1,622 @@
+.home {
+  background-color: #2f3334;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  padding-right: 80px;
+  padding-bottom: 25px;
+  padding-left: 80px;
+  height: 94px;
+  background-color: #181a1c;
+  gap: 20px;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.header-logo-chill {
+  display: flex;
+  height: 44px;
+}
+
+.header-logo-kecil {
+  display: none;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  list-style-type: none;
+  gap: 12px;
+}
+
+.nav-item {
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: 140%;
+  letter-spacing: 0.2px;
+}
+
+.account {
+  display: flex;
+  width: 76px;
+  height: 40px;
+  gap: 8px;
+  align-items: center;
+}
+
+.account img {
+  display: flex;
+  border-radius: 50%;
+  height: 40px;
+  width: 40px;
+}
+
+.herosect {
+  position: relative;
+  background-image: url("../images/headline.png");
+  height: 587px;
+  background-size: cover; /* Makes the image cover the entire section */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.headline-content {
+  display: flex;
+  flex-direction: column;
+  row-gap: 40px;
+  height: 233px;
+  padding-right: 80px;
+  padding-bottom: 25px;
+  padding-left: 80px;
+  gap: 20px;
+}
+
+.headline-content h1 {
+  font-size: 48px;
+  width: 380;
+  height: 53px;
+}
+
+.headline-content p {
+  font-size: 18px;
+  width: 668px;
+  height: 75px;
+}
+
+.mulai-selengkapnya {
+  display: flex;
+  justify-content: space-between;
+  height: 45px;
+  gap: 10px;
+}
+
+.mulai-selengkapnya-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.mulai {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 48px;
+  padding-top: 10px;
+  padding-right: 26px;
+  padding-bottom: 10px;
+  padding-left: 26px;
+  gap: 8px;
+  background-color: #0f1e93;
+}
+
+.selengkapnya {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 10px;
+  padding-right: 26px;
+  padding-bottom: 10px;
+  padding-left: 26px;
+  gap: 8px;
+  border-radius: 45px;
+  background-color: #22282a;
+}
+
+.selengkapnya img {
+  display: flex;
+  width: 24px;
+  height: 24px;
+}
+
+.eighteen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding-top: 10px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  gap: 8px;
+  color: #fff;
+  border: 1px solid #fff;
+}
+
+.mute {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  padding-top: 10px;
+  padding-right: 10px;
+  padding-bottom: 10px;
+  padding-left: 10px;
+  gap: 8px;
+}
+
+.mute img {
+  display: flex;
+  width: 44px;
+  height: 44px;
+}
+
+.lanjut-nonton {
+  display: flex;
+  justify-content: space-between;
+  font-size: 37px;
+  height: 50px;
+  padding-top: 0px;
+  padding-left: 80px;
+  padding-bottom: 0px;
+  padding-right: 80px;
+  gap: 20px;
+  background-color: #181a1c;
+}
+
+.section-continue {
+  display: flex;
+  justify-content: space-between;
+  overflow-x: auto;
+  overflow-y: hidden;
+  height: 235px;
+  padding-top: 20px;
+  padding-left: 80px;
+  padding-bottom: 80px;
+  padding-right: 80px;
+  gap: 20px;
+  background-color: #181a1c;
+}
+
+.continue-first {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: space-between;
+  align-items: flex-end;
+  background-image: url("../images/dontlookup.png");
+  border-radius: 8px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 302px;
+  padding: 10px;
+}
+
+.continue-second {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: space-between;
+  align-items: flex-end;
+  background-image: url("../images/thebatman.png");
+  border-radius: 8px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 302px;
+  padding: 10px;
+}
+
+.continue-third {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: space-between;
+  align-items: flex-end;
+  background-image: url("../images/bluelock.png");
+  border-radius: 8px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 302px;
+  padding: 10px;
+}
+
+.continue-fourth {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: space-between;
+  align-items: flex-end;
+  background-image: url("../images/amancalledoto.png");
+  border-radius: 8px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  width: 302px;
+  padding: 10px;
+}
+
+.top-rating {
+  display: flex;
+  justify-content: space-between;
+  overflow-x: auto;
+  overflow-y: hidden;
+  height: 365px;
+  padding-top: 20px;
+  padding-left: 80px;
+  padding-bottom: 80px;
+  padding-right: 80px;
+  gap: 20px;
+  background-color: #181a1c;
+}
+
+.site-footer {
+  background-color: #181a1c; /* Warna latar belakang footer yang gelap */
+  color: #eaeaea; /* Warna teks utama yang terang */
+  padding: 60px 0; /* Jarak atas-bawah di dalam footer */
+}
+
+.footer-container {
+  max-width: 1200px; /* Lebar maksimum konten */
+  margin: 0 auto; /* Menengahkan kontainer */
+  padding: 0 20px; /* Jarak kanan-kiri untuk layar kecil */
+  display: flex; /* Menggunakan Flexbox untuk tata letak kolom */
+  justify-content: space-between; /* Mendorong kolom ke tepi */
+  gap: 40px; /* Jarak antar kolom */
+}
+
+.footer-column {
+  flex: 1; /* Memberi ruang yang fleksibel untuk setiap kolom */
+}
+
+/* --- Kolom Kiri (Logo & Copyright) --- */
+.footer-left {
+  flex-basis: 250px; /* Memberi lebar dasar pada kolom kiri */
+  flex-grow: 0; /* Mencegah kolom ini membesar */
+}
+
+.copyright {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #888888;
+}
+
+/* --- Kolom Tengah (Genre) --- */
+.footer-middle {
+  flex-grow: 2; /* Membuat kolom tengah mengambil lebih banyak ruang */
+}
+
+h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.genre-list {
+  padding: 0;
+  margin: 0;
+  list-style: none; /* Menghilangkan bullet points */
+  display: grid; /* Menggunakan CSS Grid untuk daftar genre */
+  grid-template-columns: repeat(4, 1fr); /* Membuat 4 kolom */
+  gap: 15px 10px; /* Jarak vertikal dan horizontal antar item */
+}
+
+/* --- Kolom Kanan (Bantuan) --- */
+.help-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.help-list li {
+  margin-bottom: 15px; /* Jarak antar item di daftar bantuan */
+}
+
+/* --- Gaya Link Umum --- */
+a {
+  color: #eaeaea;
+  text-decoration: none; /* Menghilangkan garis bawah */
+  transition: color 0.3s ease; /* Efek transisi halus */
+}
+
+a:hover {
+  color: #ffffff; /* Mengubah warna saat kursor di atasnya */
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 6px;
+    padding-right: 20px;
+    padding-bottom: 6px;
+    padding-left: 20px;
+    height: 56px;
+    background-color: #181a1c;
+    gap: 12px;
+  }
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .header-logo-chill {
+    display: none;
+  }
+  .header-logo-kecil {
+    display: flex;
+    height: 44px;
+    gap: 4px;
+  }
+  .nav-item {
+    display: flex;
+    color: #fff;
+    font-size: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+  }
+  .account {
+    display: flex;
+    width: 20px;
+    height: 20px;
+    gap: 4px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .account img {
+    display: flex;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+  }
+
+  .herosect {
+    display: flex;
+    height: 225px;
+    gap: 20px;
+  }
+  .headline-content {
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    height: 200px;
+    padding-top: 6px;
+    padding-right: 20px;
+    padding-bottom: 6px;
+    padding-left: 20px;
+    gap: 40px;
+  }
+  .headline-content h1 {
+    font-size: 24px;
+    width: 190;
+    height: 29px;
+  }
+  .headline-content p {
+    font-size: 12px;
+    width: 320px;
+    height: 40px;
+  }
+  .mulai-selengkapnya {
+    display: flex;
+    justify-content: space-between;
+    height: 25px;
+    gap: 10px;
+  }
+
+  .mulai {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 24px;
+    padding-top: 5px;
+    padding-right: 13px;
+    padding-bottom: 5px;
+    padding-left: 13px;
+    gap: 8px;
+    background-color: #0f1e93;
+  }
+  .mulai span {
+    font-size: 12px;
+  }
+
+  .selengkapnya {
+    display: flex;
+    align-items: center;
+    align-content: space-between;
+    justify-content: center;
+    padding-top: 5px;
+    padding-right: 13px;
+    padding-bottom: 5px;
+    padding-left: 13px;
+    gap: 4px;
+    border-radius: 45px;
+    background-color: #22282a;
+  }
+  .selengkapnya span {
+    font-size: 12px;
+  }
+  .selengkapnya img {
+    display: flex;
+    width: 12px;
+    height: 12px;
+  }
+
+  .eighteen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding-top: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    font-size: 12px;
+    color: #fff;
+    border: 1px solid #fff;
+  }
+
+  .mute {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    gap: 8px;
+  }
+
+  .mute img {
+    display: flex;
+    width: 25px;
+    height: 25px;
+  }
+
+  .lanjut-nonton {
+    display: flex;
+    justify-content: space-between;
+    font-size: 24px;
+    height: 50px;
+    padding-top: 0px;
+    padding-left: 20px;
+    padding-bottom: 0px;
+    padding-right: 20px;
+    gap: 10px;
+    background-color: #181a1c;
+  }
+
+  .section-continue {
+    display: flex;
+    justify-content: space-between;
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: 180px;
+    padding-top: 0px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    gap: 20px;
+    background-color: #181a1c;
+  }
+
+  .continue-first {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    background-image: url("../images/dontlookup.png");
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    height: 141px;
+    padding: 10px;
+  }
+
+  .continue-second {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    background-image: url("../images/thebatman.png");
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    height: 141px;
+    padding: 10px;
+  }
+
+  .continue-third {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    background-image: url("../images/bluelock.png");
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    height: 141px;
+    padding: 10px;
+  }
+
+  .continue-fourth {
+    display: flex;
+    flex: 0 0 auto;
+    justify-content: space-between;
+    align-items: flex-end;
+    background-image: url("../images/amancalledoto.png");
+    border-radius: 8px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 302px;
+    height: 141px;
+    padding: 10px;
+  }
+
+  .top-rating {
+    display: flex;
+    justify-content: space-between;
+    overflow-x: auto;
+    overflow-y: hidden;
+    height: 145px;
+    padding-top: 0px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    gap: 20px;
+    background-color: #181a1c;
+  }
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .genre-list {
+    display: none;
+  }
+
+  .help-list {
+    display: none;
+  }
+}

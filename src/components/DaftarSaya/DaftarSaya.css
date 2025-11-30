@@ -1,0 +1,324 @@
+/* src/components/DaftarSaya/DaftarSaya.css */
+
+/* --- REUSE STYLES DARI HOME.CSS --- */
+/* Karena kita tidak memiliki global.css di sini, Anda perlu mengimpornya atau menyalin gaya header/footer/dropdown dari Home.css yang sudah responsif. 
+Untuk demo, saya asumsikan file ini berada di lokasi yang sama dengan Home.css dan global.css diimpor di main.jsx. */
+
+/* === GLOBAL PAGE STYLES === */
+.daftar-saya-page {
+    background-color: #181a1c; /* Latar belakang sama dengan header/footer/main content di Home */
+    min-height: 100vh;
+}
+
+/* === HEADER STYLES (Disalin dari Home.css) === */
+
+/* === MAIN CONTENT (DAFTAR SAYA) STYLES === */
+.daftar-saya-main {
+    padding: 20px 80px 60px 80px;
+    background-color: #181a1c;
+}
+
+.main-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding-top: 10px;
+}
+
+.movie-grid {
+    display: grid;
+    /* Membuat 6 kolom untuk desktop, dengan gap 20px */
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 20px;
+}
+
+.movie-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    transition: transform 0.3s;
+    /* Mengatur rasio aspek untuk meniru gambar poster */
+    padding-top: 150%; 
+    height: 0; 
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.movie-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tag, .top-badge {
+    position: absolute;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #fff;
+    z-index: 5;
+}
+
+.top-badge {
+    top: 10px;
+    right: 10px;
+    background-color: #cc0000; /* Merah untuk TOP 10 */
+}
+
+.tag.new {
+    top: 10px;
+    left: 10px;
+    background-color: #007bff; /* Biru untuk Episode Baru */
+}
+/* === END MAIN CONTENT STYLES === */
+
+
+/* === FOOTER STYLES (Disalin dari Home.css) === */
+.site-footer {
+    background-color: #181a1c;
+    color: #eaeaea;
+    padding: 60px 0;
+    border-top: 1px solid #222;
+}
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+/* ... (Gaya kolom, genre-list, help-list, dll. disalin dari Home.css) ... */
+.footer-column { flex: 1; }
+.footer-left { flex-basis: 250px; flex-grow: 0; }
+.copyright { margin-top: 15px; font-size: 14px; color: #888888; }
+.footer-middle { flex-grow: 2; }
+h4 { font-size: 18px; font-weight: bold; color: #ffffff; margin-top: 0; margin-bottom: 25px; }
+.genre-list { padding: 0; margin: 0; list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px 10px; }
+.help-list { padding: 0; margin: 0; list-style: none; }
+.help-list li { margin-bottom: 15px; }
+
+
+/* === DAFTAR SAYA SPECIFIC STYLES === */
+
+.daftarsaya-content {
+    padding: 60px 80px;
+    background-color: #181a1c;
+}
+
+.daftarsaya-content h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.daftarsaya-content p {
+    font-size: 18px;
+    color: #aaa;
+    margin-bottom: 40px;
+}
+
+/* --- FILTER TABS (Saat ini tidak digunakan di JSX tapi disiapkan) --- */
+.filter-tabs {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #2c2f33;
+}
+
+.filter-button {
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 18px;
+    padding: 10px 0;
+    cursor: pointer;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.filter-button:hover {
+    color: #fff;
+}
+
+.filter-button.active {
+    color: #fff;
+    font-weight: 700;
+}
+
+.filter-button.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; 
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #0f1e93; 
+    border-radius: 2px 2px 0 0;
+}
+
+/* --- MOVIE GRID --- */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    gap: 20px;
+}
+
+.movie-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 0;
+    padding-top: 150%; 
+    cursor: pointer;
+    background-color: #2c2f33; 
+}
+
+.movie-card:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+    z-index: 10;
+}
+
+.movie-card img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.top-badge { 
+    position: absolute; 
+    top: 10px; 
+    right: 10px; 
+    background-color: #cc0000; 
+    font-size: 12px; 
+    padding: 4px 8px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    color: #fff; 
+    z-index: 5; 
+}
+.tag.new { 
+    position: absolute; 
+    top: 10px; 
+    left: 10px; 
+    background-color: #007bff; 
+    font-size: 12px; 
+    padding: 4px 8px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    color: #fff; 
+    z-index: 5; 
+}
+
+
+/* === MEDIA QUERY (RESPONSIF) STYLES === */
+@media (max-width: 600px) {
+    /* --- HEADER RESPONSIF --- */
+    .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 6px;
+    padding-right: 20px;
+    padding-bottom: 6px;
+    padding-left: 20px;
+    height: 56px;
+    background-color: #181a1c;
+    gap: 12px;
+  }
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .header-logo-chill {
+    display: none;
+  }
+  .header-logo-kecil {
+    display: flex;
+    height: 44px;
+    gap: 4px;
+  }
+  .nav-item {
+    display: flex;
+    color: #fff;
+    font-size: 10px;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    line-height: 140%;
+    letter-spacing: 0.2px;
+  }
+  .account {
+    display: flex;
+    width: 20px;
+    height: 20px;
+    gap: 4px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .account img {
+    display: flex;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+  }
+
+    .dropdown-menu { 
+        top: 30px; 
+        right: 0px; 
+        min-width: 150px; 
+    }
+
+    /* --- MAIN CONTENT RESPONSIF --- */
+    .daftar-saya-main {
+        padding: 10px 40px 30px 40px;
+        background-color: #181a1c;
+    }
+
+    .daftarsaya-content {
+        padding: 20px;
+    }
+    
+    .daftarsaya-content h1 {
+        font-size: 32px;
+    }
+    
+    .daftarsaya-content p {
+        font-size: 14px;
+        margin-bottom: 30px;
+    }
+
+    /* Movie Grid */
+    .movie-grid {
+        grid-template-columns: repeat(3, 1fr); /* 3 kolom di mobile */
+        gap: 10px;
+    }
+
+    /* --- FOOTER RESPONSIF --- */
+    .footer-container {
+        flex-direction: column;
+        padding: 0 20px;
+    }
+    .footer-left {
+        margin-bottom: 20px;
+    }
+    .genre-list, .help-list {
+        display: none;
+    }
+}
